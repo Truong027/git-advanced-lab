@@ -1,3 +1,4 @@
+javascript
 export function getEnv() {
-  return "development";
+  return "staging";
 }
